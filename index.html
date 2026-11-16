@@ -13,11 +13,11 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.discoveryourselflab.in/">
 <meta property="og:title" content="Discover Yourself Lab — Bhumi &amp; Akash">
-<meta property="og:description" content="A structured, soulful journey to discover what you are here to do. Seed Cohort begins 6 December 2026, Bengaluru.">
+<meta property="og:description" content="Two Sundays to begin your inner exploration. Seed Cohort: 6 &amp; 13 December 2026 at Fireflies Centre, Kanakapura Road, Bengaluru. Registrations close 30 November.">
 <meta property="og:image" content="https://www.discoveryourselflab.in/assets/hero-soil-sky.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Discover Yourself Lab — Bhumi &amp; Akash">
-<meta name="twitter:description" content="A structured, soulful journey to discover what you are here to do. Seed Cohort begins 6 December 2026, Bengaluru.">
+<meta name="twitter:description" content="Two Sundays to begin your inner exploration. Seed Cohort: 6 &amp; 13 December 2026 at Fireflies Centre, Kanakapura Road, Bengaluru. Registrations close 30 November.">
 <meta name="twitter:image" content="https://www.discoveryourselflab.in/assets/hero-soil-sky.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -90,6 +90,8 @@
   .cohort{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;margin-top:2rem;font-size:.95rem;color:var(--ink-soft)}
   .cohort span{display:inline-flex;align-items:center;gap:.5rem}
   .cohort span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--primary)}
+  .cohort a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(44,24,16,.3)}
+  .cohort a:hover{color:var(--ink)}
 
   /* Sections */
   h2.display{font-size:1.9rem;margin-top:1.5rem;line-height:1.15}
@@ -118,6 +120,25 @@
   .way p{margin-top:.5rem;font-size:1.05rem;color:var(--ink-soft)}
   .way.format{background:var(--footer);border-top:3px solid var(--primary);padding:1.5rem;margin-top:1rem;border-radius:4px}
   .way.format h3{color:var(--primary)}
+  .way.format a{text-decoration:underline;text-underline-offset:3px}
+
+  /* Venue */
+  .dates{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.5rem}
+  .date{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:7.5rem;padding:1rem 1.25rem;
+        background:#fff;border:1px solid var(--line);border-radius:14px}
+  .date .dow{font-size:.75rem;font-weight:600;letter-spacing:.22em;color:var(--akash)}
+  .date .day{font-family:var(--serif);font-size:3.5rem;line-height:1;color:var(--ink)}
+  .date .mon{font-size:.75rem;font-weight:600;letter-spacing:.22em;color:var(--primary)}
+  .date-note{align-self:center;max-width:20rem;font-size:1rem;color:var(--ink-soft)}
+  .venue-photos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.5rem}
+  .venue-photos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--footer)}
+  .venue-photos img.bamboo{object-position:center 70%}
+  .venue-meta{display:grid;grid-template-columns:1fr;gap:1.5rem;margin-top:2.5rem;align-items:start}
+  .address{font-size:1.05rem;color:var(--ink-soft);font-style:normal}
+  .address strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.5rem;color:var(--ink);margin-bottom:.25rem}
+  .address .btn{margin-top:1.25rem}
+  .map{position:relative;width:100%;aspect-ratio:4/3;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--footer)}
+  .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
   /* Facilitators */
   .people{display:grid;grid-template-columns:1fr;gap:3rem;margin-top:3rem}
@@ -156,6 +177,7 @@
     .ways{grid-template-columns:1fr 1fr}
     .way.format{grid-column:1 / -1}
     .person{flex-direction:row;align-items:flex-start;gap:2.5rem}
+    .venue-meta{grid-template-columns:2fr 3fr;gap:2.5rem}
   }
   @media (min-width:1024px){.hero h1{font-size:6.5rem}}
 </style>
@@ -183,9 +205,9 @@
       <p class="hero-lede rise d2">A discovery journey for young adults, seekers, and those ready to find their element.</p>
       <h1 class="display rise d3">Find what you are<br><span class="accent">here to do.</span></h1>
       <div class="cohort rise d3">
-        <span>Seed Cohort begins Sunday, 6 December 2026</span>
-        <span>Register by 15 November</span>
-        <span>Bengaluru</span>
+        <span>Seed Cohort: Sundays, 6 &amp; 13 December 2026</span>
+        <span><a href="#venue">Fireflies Centre, Kanakapura Road</a></span>
+        <span>Registrations close 30 November</span>
       </div>
       <a href="https://tinyurl.com/DYLwhatsappgroup" class="btn rise d3">I'm interested <span aria-hidden="true">→</span></a>
     </div>
@@ -222,7 +244,36 @@
       <div class="way"><h3>Volunteering.</h3><p>Pick a project alone or in a group. Guided reflections on what this brings up in you.</p></div>
       <div class="way"><h3>Daily practice.</h3><p>Morning awareness capsule and an evening reflection in your DYL Diary.</p></div>
       <div class="way"><h3>Nature.</h3><p>We meet in green, open spaces. Soil underfoot, sky overhead.</p></div>
-      <div class="way format"><h3>The format</h3><p>12 Sundays in-person meeting over 3 months, in Bengaluru and outskirts.</p></div>
+      <div class="way format"><h3>The Seed Cohort</h3><p>Two in-person Sundays in December, <strong>6th and 13th</strong>, at <a href="#venue">Fireflies Centre, Kanakapura Road, Bengaluru</a>. A chance to begin your inner exploration before the new year begins.</p></div>
+    </div>
+  </section>
+
+  <section id="venue" class="narrow" style="padding-top:0">
+    <p class="eyebrow">Where we meet</p>
+    <h2 class="display">Two Sundays in the green, cool quiet of <span class="accent">Fireflies Centre.</span></h2>
+
+    <div class="dates">
+      <div class="date"><span class="dow">SUN</span><span class="day">6</span><span class="mon">DEC 2026</span></div>
+      <div class="date"><span class="dow">SUN</span><span class="day">13</span><span class="mon">DEC 2026</span></div>
+      <p class="date-note">Come for both Sundays. Registrations close <strong>30 November</strong>.</p>
+    </div>
+
+    <div class="venue-photos">
+      <img src="/assets/fireflies-path.jpg" alt="Stone path winding past a brick cottage under tall trees at Fireflies Centre" loading="lazy" width="525" height="700">
+      <img src="/assets/fireflies-bamboo.jpg" class="bamboo" alt="Green garden benches in a bamboo grove at Fireflies Centre" loading="lazy" width="525" height="700">
+    </div>
+
+    <div class="venue-meta">
+      <address class="address">
+        <strong>Fireflies Intercultural Centre</strong>
+        Dinnepalya, Kaggalipura Post,<br>
+        Kanakapura Road, Bengaluru 560082
+        <br>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=12.8098761%2C77.4893374" target="_blank" rel="noopener">Open in Google Maps <span aria-hidden="true">→</span></a>
+      </address>
+      <div class="map">
+        <iframe title="Map showing Fireflies Intercultural Centre, Kanakapura Road, Bengaluru" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15562.065344941491!2d77.4893374!3d12.8098761!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x3d7267617ee5bac0!2sFireflies%20Intercultural%20Center!5e0!3m2!1sen!2sin!4v1645870549255!5m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
     </div>
   </section>
 
@@ -286,10 +337,10 @@
   </section>
 
   <section id="interest" class="narrow interest">
-    <p class="eyebrow">Bengaluru · Seed Cohort</p>
-    <h2 class="display">Begins <span class="accent">6 December 2026.</span></h2>
+    <p class="eyebrow">Fireflies Centre, Bengaluru · Seed Cohort</p>
+    <h2 class="display">Sundays, <span class="accent">6 &amp; 13 December 2026.</span></h2>
     <p class="sub">Join our WhatsApp group to hear more and ask questions before signing up.</p>
-    <p class="note">Cohort size is limited by design. Registrations close 15 November 2026.</p>
+    <p class="note">Cohort size is limited by design. Registrations close 30 November 2026.</p>
     <a href="https://tinyurl.com/DYLwhatsappgroup" class="btn">I'm interested <span aria-hidden="true">→</span></a>
   </section>
 

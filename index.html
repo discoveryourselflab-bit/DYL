@@ -13,12 +13,12 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.discoveryourselflab.in/">
 <meta property="og:title" content="Discover Yourself Lab — Bhumi &amp; Akash">
-<meta property="og:description" content="Two Sundays to begin your inner exploration. Seed Cohort: 6 &amp; 13 December 2026 at Fireflies Centre, Kanakapura Road, Bengaluru. Registrations close 30 November.">
-<meta property="og:image" content="https://www.discoveryourselflab.in/assets/hero-soil-sky.jpg">
+<meta property="og:description" content="A discovery journey in nature, every Sunday in Bengaluru. Join any Sunday you’re free: Yoga and breath, time outdoors, self-inquiry and a circle of fellow seekers.">
+<meta property="og:image" content="https://www.discoveryourselflab.in/assets/og-dyl.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Discover Yourself Lab — Bhumi &amp; Akash">
-<meta name="twitter:description" content="Two Sundays to begin your inner exploration. Seed Cohort: 6 &amp; 13 December 2026 at Fireflies Centre, Kanakapura Road, Bengaluru. Registrations close 30 November.">
-<meta name="twitter:image" content="https://www.discoveryourselflab.in/assets/hero-soil-sky.jpg">
+<meta name="twitter:description" content="A discovery journey in nature, every Sunday in Bengaluru. Join any Sunday you’re free: Yoga and breath, time outdoors, self-inquiry and a circle of fellow seekers.">
+<meta name="twitter:image" content="https://www.discoveryourselflab.in/assets/og-dyl.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -101,6 +101,13 @@
   .list li{display:flex;gap:1rem;border-top:1px solid var(--line);padding:1rem 0 0;margin-top:1rem;font-size:1.125rem;color:var(--ink-soft)}
   .list li::before{content:"";flex-shrink:0;width:6px;height:6px;margin-top:.7rem;border-radius:50%;background:var(--primary)}
 
+  /* Kids track */
+  .kids{margin-top:2.5rem;background:var(--footer);border-left:3px solid var(--akash);border-radius:4px;padding:1.5rem 1.6rem}
+  .kids p.eyebrow{font-size:.7rem;margin-top:0;color:var(--akash)}
+  .kids h3{margin-top:.4rem;font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.2;color:var(--ink)}
+  .kids h3 em{color:var(--akash)}
+  .kids p{margin-top:.5rem;font-size:1.05rem;color:var(--ink-soft)}
+
   /* Quote band */
   .band{background:var(--band);color:var(--band-ink);border-block:1px solid var(--line)}
   .band .narrow{text-align:center}
@@ -122,23 +129,29 @@
   .way.format h3{color:var(--primary)}
   .way.format a{text-decoration:underline;text-underline-offset:3px}
 
-  /* Venue */
-  .dates{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.5rem}
-  .date{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:7.5rem;padding:1rem 1.25rem;
-        background:#fff;border:1px solid var(--line);border-radius:14px}
-  .date .dow{font-size:.75rem;font-weight:600;letter-spacing:.22em;color:var(--akash)}
-  .date .day{font-family:var(--serif);font-size:3.5rem;line-height:1;color:var(--ink)}
-  .date .mon{font-size:.75rem;font-weight:600;letter-spacing:.22em;color:var(--primary)}
-  .date-note{align-self:center;max-width:20rem;font-size:1rem;color:var(--ink-soft)}
-  .venue-photos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.5rem}
-  .venue-photos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--footer)}
-  .venue-photos img.bamboo{object-position:center 70%}
-  .venue-meta{display:grid;grid-template-columns:1fr;gap:1.5rem;margin-top:2.5rem;align-items:start}
-  .address{font-size:1.05rem;color:var(--ink-soft);font-style:normal}
-  .address strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.5rem;color:var(--ink);margin-bottom:.25rem}
-  .address .btn{margin-top:1.25rem}
-  .map{position:relative;width:100%;aspect-ratio:4/3;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--footer)}
-  .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  /* A Sunday at DYL */
+  .sunday{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:2.5rem}
+  .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.5rem}
+  .step .n{font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--akash)}
+  .step h3{margin-top:.4rem;font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.2}
+  .step p{margin-top:.4rem;font-size:1rem;color:var(--ink-soft)}
+  .step.hand{background:var(--footer);border-color:transparent;border-left:3px solid var(--primary)}
+  .step.hand h3{color:var(--primary)}
+
+  /* Places collage */
+  .places-intro{margin-top:1.5rem;font-size:1.125rem;color:var(--ink-soft);max-width:44rem}
+  .collage{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:11rem;gap:.6rem;margin-top:2.5rem}
+  .collage figure{position:relative;overflow:hidden;border-radius:12px;background:var(--footer)}
+  .collage img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.16,1,.3,1)}
+  .collage figure:hover img{transform:scale(1.04)}
+  .collage figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .8rem .6rem;font-size:.78rem;letter-spacing:.04em;
+       color:#FAF6EF;background:linear-gradient(to top,rgba(44,24,16,.62),transparent)}
+  .collage .lake,.collage .hall,.collage .hill{grid-column:span 2}
+  .collage .hill img{object-position:center 52%}
+  .collage .lake{grid-row:span 2}
+  .collage .hall img{object-position:center 62%}
+  .collage .grass img{object-position:center 60%}
+  .places-note{margin-top:1.5rem;font-size:.95rem;color:var(--muted)}
 
   /* Facilitators */
   .people{display:grid;grid-template-columns:1fr;gap:3rem;margin-top:3rem}
@@ -177,9 +190,16 @@
     .ways{grid-template-columns:1fr 1fr}
     .way.format{grid-column:1 / -1}
     .person{flex-direction:row;align-items:flex-start;gap:2.5rem}
-    .venue-meta{grid-template-columns:2fr 3fr;gap:2.5rem}
+    .sunday{grid-template-columns:1fr 1fr}
+    .collage{grid-template-columns:repeat(5,1fr);grid-auto-rows:auto;grid-template-rows:17rem 17rem;
+             grid-template-areas:"lake lake trail forest walk" "grass hall hall hall hill"}
+    .collage figure{grid-column:auto;grid-row:auto}
+    .collage .lake{grid-area:lake}.collage .hall{grid-area:hall}
+    .collage .trail{grid-area:trail}.collage .forest{grid-area:forest}.collage .walk{grid-area:walk}
+    .collage .grass{grid-area:grass}.collage .hill{grid-area:hill}
   }
-  @media (min-width:1024px){.hero h1{font-size:6.5rem}}
+  @media (min-width:1024px){.hero h1{font-size:6.5rem}
+    .places{max-width:72rem}}
 </style>
 </head>
 <body>
@@ -205,9 +225,9 @@
       <p class="hero-lede rise d2">A discovery journey for young adults, seekers, and those ready to find their element.</p>
       <h1 class="display rise d3">Find what you are<br><span class="accent">here to do.</span></h1>
       <div class="cohort rise d3">
-        <span>Seed Cohort: Sundays, 6 &amp; 13 December 2026</span>
-        <span><a href="#venue">Fireflies Centre, Kanakapura Road</a></span>
-        <span>Registrations close 30 November</span>
+        <span>Every Sunday in Bengaluru</span>
+        <span><a href="#sunday">Join any Sunday you’re free</a></span>
+        <span><a href="#places">Time outdoors, every week</a></span>
       </div>
       <a href="https://tinyurl.com/DYLwhatsappgroup" class="btn rise d3">I'm interested <span aria-hidden="true">→</span></a>
     </div>
@@ -231,6 +251,11 @@
       <li>Mid-career professionals whose work no longer feels meaningful</li>
       <li>Anyone ready to ask the real questions — no upper age limit</li>
     </ul>
+    <div class="kids">
+      <p class="eyebrow">Bring the family</p>
+      <h3>Kids are <em>welcome to join.</em></h3>
+      <p>We run a parallel track for them, with nature exploration, fun games and activities that help them connect to themselves and the world.</p>
+    </div>
   </section>
 
   <section id="how" class="narrow" style="padding-top:0">
@@ -243,38 +268,36 @@
       <div class="way"><h3>A circle of seekers.</h3><p>A mixed-age group where everyone learns from everyone.</p></div>
       <div class="way"><h3>Volunteering.</h3><p>Pick a project alone or in a group. Guided reflections on what this brings up in you.</p></div>
       <div class="way"><h3>Daily practice.</h3><p>Morning awareness capsule and an evening reflection in your DYL Diary.</p></div>
-      <div class="way"><h3>Nature.</h3><p>We meet in green, open spaces. Soil underfoot, sky overhead.</p></div>
-      <div class="way format"><h3>The Seed Cohort</h3><p>Two in-person Sundays in December, <strong>6th and 13th</strong>, at <a href="#venue">Fireflies Centre, Kanakapura Road, Bengaluru</a>. A chance to begin your inner exploration before the new year begins.</p></div>
+      <div class="way"><h3>Nature.</h3><p>Every Sunday includes time outdoors, in green, open places. Soil underfoot, sky overhead.</p></div>
+      <div class="way format"><h3>A rolling format</h3><p>We meet in person <strong>every Sunday</strong> in Bengaluru, and you can join on any Sunday you’re free. Core practices are facilitated each week, and you’ll receive the full DYL handbook to follow along at your own pace.</p></div>
     </div>
   </section>
 
-  <section id="venue" class="narrow" style="padding-top:0">
+  <section id="sunday" class="narrow" style="padding-top:0">
+    <p class="eyebrow">A Sunday at DYL</p>
+    <h2 class="display">Join any Sunday. <span class="accent">Pick up where you are.</span></h2>
+    <div class="sunday">
+      <div class="step"><span class="n">Practice</span><h3>Core practices</h3><p>Yoga, breath and meditation, facilitated every Sunday.</p></div>
+      <div class="step"><span class="n">Outdoors</span><h3>Time in nature</h3><p>A walk, a trail or a quiet spot under open sky, every week.</p></div>
+      <div class="step"><span class="n">Reflection</span><h3>Inquiry and sharing</h3><p>Guided self-inquiry, conversation in the circle, and time with your DYL Diary.</p></div>
+      <div class="step hand"><span class="n">To keep</span><h3>Your DYL handbook</h3><p>A full handbook for reference, so you can join on any Sunday and continue at your own pace.</p></div>
+    </div>
+  </section>
+
+  <section id="places" class="narrow places" style="padding-top:0">
     <p class="eyebrow">Where we meet</p>
-    <h2 class="display">Two Sundays in the green, cool quiet of <span class="accent">Fireflies Centre.</span></h2>
-
-    <div class="dates">
-      <div class="date"><span class="dow">SUN</span><span class="day">6</span><span class="mon">DEC 2026</span></div>
-      <div class="date"><span class="dow">SUN</span><span class="day">13</span><span class="mon">DEC 2026</span></div>
-      <p class="date-note">Come for both Sundays. Registrations close <strong>30 November</strong>.</p>
+    <h2 class="display">Green, open places in and around <span class="accent">Bengaluru.</span></h2>
+    <p class="places-intro">We choose places that help us slow down: lakesides, shaded trails, open halls among trees, hilltops at sunset. Every Sunday has time outdoors alongside our reflective sessions.</p>
+    <div class="collage">
+      <figure class="lake"><img src="/assets/places/lake.jpg" alt="A lake framed by the spreading branches of an old rain tree" loading="lazy"><figcaption>Lakeside mornings</figcaption></figure>
+      <figure class="trail"><img src="/assets/places/trail.jpg" alt="A dappled dirt path under young trees leading to a lake" loading="lazy"><figcaption>Shaded trails</figcaption></figure>
+      <figure class="forest"><img src="/assets/places/forest.jpg" alt="A person with a backpack walking a garden path beneath tall trees" loading="lazy"><figcaption>Walks among trees</figcaption></figure>
+      <figure class="walk"><img src="/assets/places/walk.jpg" alt="A small group walking single file along a grassy hill path" loading="lazy"><figcaption>Into the hills</figcaption></figure>
+      <figure class="grass"><img src="/assets/places/grass.jpg" alt="The sun setting behind tall wild grass" loading="lazy"><figcaption>Sunset stillness</figcaption></figure>
+      <figure class="hill"><img src="/assets/places/hill.jpg" alt="A view from a grassy hilltop over green countryside at sunset" loading="lazy"><figcaption>Hilltop views</figcaption></figure>
+      <figure class="hall"><img src="/assets/places/hall.jpg" alt="Participants writing and reflecting on striped mats in an open-sided hall with a tiled roof, surrounded by trees" loading="lazy"><figcaption>Open halls for reflection</figcaption></figure>
     </div>
-
-    <div class="venue-photos">
-      <img src="/assets/fireflies-path.jpg" alt="Stone path winding past a brick cottage under tall trees at Fireflies Centre" loading="lazy" width="525" height="700">
-      <img src="/assets/fireflies-bamboo.jpg" class="bamboo" alt="Green garden benches in a bamboo grove at Fireflies Centre" loading="lazy" width="525" height="700">
-    </div>
-
-    <div class="venue-meta">
-      <address class="address">
-        <strong>Fireflies Intercultural Centre</strong>
-        Dinnepalya, Kaggalipura Post,<br>
-        Kanakapura Road, Bengaluru 560082
-        <br>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=12.8098761%2C77.4893374" target="_blank" rel="noopener">Open in Google Maps <span aria-hidden="true">→</span></a>
-      </address>
-      <div class="map">
-        <iframe title="Map showing Fireflies Intercultural Centre, Kanakapura Road, Bengaluru" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15562.065344941491!2d77.4893374!3d12.8098761!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x3d7267617ee5bac0!2sFireflies%20Intercultural%20Center!5e0!3m2!1sen!2sin!4v1645870549255!5m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-      </div>
-    </div>
+    <p class="places-note">We share the meeting place for each Sunday in our WhatsApp group.</p>
   </section>
 
   <section class="band">
@@ -337,10 +360,10 @@
   </section>
 
   <section id="interest" class="narrow interest">
-    <p class="eyebrow">Fireflies Centre, Bengaluru · Seed Cohort</p>
-    <h2 class="display">Sundays, <span class="accent">6 &amp; 13 December 2026.</span></h2>
+    <p class="eyebrow">Bengaluru · Every Sunday</p>
+    <h2 class="display">Join us <span class="accent">any Sunday.</span></h2>
     <p class="sub">Join our WhatsApp group to hear more and ask questions before signing up.</p>
-    <p class="note">Cohort size is limited by design. Registrations close 30 November 2026.</p>
+    <p class="note">Groups are kept small by design. Tell us which Sunday suits you and we’ll share the details.</p>
     <a href="https://tinyurl.com/DYLwhatsappgroup" class="btn">I'm interested <span aria-hidden="true">→</span></a>
   </section>
 
